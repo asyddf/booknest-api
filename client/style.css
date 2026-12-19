@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; background: #f4f1ea; margin: 0; color: #2b2b2b; }
+.page { max-width: 900px; margin: 0 auto; padding: 20px; }
+h1 { margin-bottom: 4px; }
+.card { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+input, select, button { padding: 8px; font-size: 14px; }
+button { cursor: pointer; background: #3b6e5c; color: #fff; border: none; border-radius: 4px; }
+button.danger { background: #b04a4a; }
+button.light { background: #ddd; color: #222; }
+.book { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding: 8px 0; }
+.muted { color: #777; font-size: 13px; }
+.message { background: #fff3cd; padding: 8px; border-radius: 4px; margin-bottom: 12px; }
+.error { background: #f8d7da; }
